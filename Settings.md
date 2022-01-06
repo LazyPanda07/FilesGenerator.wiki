@@ -1,4 +1,7 @@
-Each settings file needs to set generation mode.
+**Each settings file needs to set generation mode.**
+
+## General
+
 * generationMode - Available modes: CPP, Custom.
 
 ## CPP mode
