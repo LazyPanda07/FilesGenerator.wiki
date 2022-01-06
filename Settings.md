@@ -1,12 +1,22 @@
-# Available settings:
+# Available settings
+
+Each settings file needs to set generation mode.
+* generationMode - Available modes: CPP, Custom.
+
+## CPP mode
 
 * headerSamplePath - path to text file with sample to create header file
 * headerOutPath - output path for created header file
-* headerSampleArguments - arguments for placeholders in std::format with numeration ({0}, {1}, ...), all arguments must be strings
+* headerSampleArguments - arguments for placeholders in format({0}, {1}, ...), all arguments must be strings
 
 ***
 
-* cppSamplePath - path to text file with sample to create cpp file
-* cppOutPath - output path for created cpp file
-* cppSampleArguments - arguments for placeholders in std::format with numeration ({0}, {1}, ...), all arguments must be strings
+* cppSamplePath - path to text file with sample to create .cpp file
+* cppOutPath - output path for created .cpp file
+* cppSampleArguments - arguments for placeholders in format({0}, {1}, ...), all arguments must be strings
 
+## Custom mode
+
+* samplePath - path to text file with sample to create custom file
+* outputPath - output path for created custom file
+* sampleArguments - arguments for placeholders in format({0}, {1}, ...), all arguments must be strings
