@@ -21,3 +21,22 @@
 * samplePath - path to text file with sample to create custom file
 * outputPath - output path for created custom file
 * sampleArguments - arguments for placeholders in format({0}, {1}, ...), all arguments must be array of strings
+
+# Example
+``` json
+{
+  "generationMode": "CPP",
+
+  "headerSamplePath": "header.txt",
+  "headerOutPath": "src/output",
+  "headerSampleArguments": [
+    "NewClass"
+  ],
+
+  "cppSamplePath": "cpp.txt",
+  "cppOutPath": "src/output",
+  "cppSampleArguments": [
+    "NewClass"
+  ]
+}
+```
