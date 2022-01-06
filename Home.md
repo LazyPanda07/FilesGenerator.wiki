@@ -1,3 +1,5 @@
 Welcome to the FilesGenerator wiki!
 
-## [Settings](https://github.com/LazyPanda07/FilesGenerator/wiki/Settings)
+## Settings
+
+[All available settings](https://github.com/LazyPanda07/FilesGenerator/wiki/Settings)
