@@ -21,7 +21,7 @@
 ## Custom mode
 
 * customSamplePath - path to text file with sample to create custom file
-* customOutputPath - output path for created custom file
+* customOutPath - output path for created custom file
 * customSampleArguments - arguments for placeholders in format - {0}, {1}, ..., all arguments must be array of strings
 
 # Example
